@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "task-board": {
+      "command": "node",
+      "args": ["tools/task-board/server.js"],
+      "env": {}
+    }
+  }
+}
